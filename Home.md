@@ -1,10 +1,7 @@
 # Support
 
 ## NHLGames
-Issues related to the main app is related to the User Interface only   
-All external apps that NHLGames use to get streams can affect NHLGames and it can become buggy.  
-
-Every category below are all kind of external applications that can affect the way NHLGames works.
+Issues related to the main app is related to the User Interface only. All external apps that NHLGames use to get streams can affect NHLGames and it can become buggy. Every category below are all kind of external applications that can affect the way NHLGames works.
 
 ## Getting streams
 Issues related to Getting streams are related to these categories below
