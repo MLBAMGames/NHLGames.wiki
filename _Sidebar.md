@@ -3,7 +3,7 @@
 * [Games won't record](games-wont-record)
 
 ### // *Getting streams*
-NHL API
+
 Server & Hosts file
   * [Games won't load](games-wont-load)
   * [Hosts file issues](hosts-file-issues)
