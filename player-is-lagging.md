@@ -1,4 +1,4 @@
-### ///_Player is lagging_
+### // _Player is lagging_
 #### Are you using a laptop on power saver mode ? --> use Performance mode
 > Streaming games needs processor time and network bandwidth, so your laptop has to be set to *High Performance* mode.
 
