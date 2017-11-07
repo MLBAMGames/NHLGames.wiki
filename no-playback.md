@@ -1,4 +1,4 @@
-### ///_No playback_
+### // _No playback_
 #### Player used to open, but it does not anymore --> Kill old processes of this player
 > Sometimes a player process can still runs even if the stream ended and an old process of the same name can affect another from starting. So, right click on your Windows taskbar and click on Start Task Manager *CTRL+Shift+ESC*.
 > - Go to Processes tab.
