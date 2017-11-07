@@ -1,23 +1,20 @@
-NHLGames UI
+### // *NHLGames UI*
 * [App won't start](app-wont-start)
-* [Display issues](display-issues)
-* [Games won't load](games-wont-load)
-* [Games won't start](games-wont-start)
+* [Games won't record](games-wont-record)
 
-* [Ad Detection Modules](ad-detection-modules)
-
-Getting streams
-* NHL API
-
-* Server & Hosts file
+### // *Getting streams*
+NHL API
+Server & Hosts file
+  * [Games won't load](games-wont-load)
   * [Hosts file issues](hosts-file-issues)
 
-Watching streams
-* Media players
+### // *Watching streams*
+Streamer
+  * [Games won't start](games-wont-start)
+
+Media players
   * [No playback](no-playback)
   * [Player is lagging](player-is-lagging)
-  * MPV
-     * [No audio](no-audio)
-* Streamer
+  * [MPC No audio](mpc-no-audio)
 
 
