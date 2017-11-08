@@ -1,11 +1,11 @@
 ### // *NHLGames UI*
 * [App won't start](app-wont-start)
+* [App can't add entry to Hosts file](hosts-file-issues)
 * [Games won't record](games-wont-record)
-* [Impossible to change Hosts file](impossible-to-change-hosts-file)
 
 ### // *Getting streams*
   * [Games won't load](games-wont-load)
-  * [Hosts file issues](hosts-file-issues)
+  * [Testing Hosts file fails](hosts-file-issues)
 
 ### // *Watching streams*
   * [Games won't start](games-wont-start)
