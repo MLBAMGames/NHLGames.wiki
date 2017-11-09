@@ -1,3 +1,9 @@
+# NHLGames Wiki
+
+This wiki focus on technical support.  
+If you want to know more about NHLGames or see a quick overview of the app:  
+[Read Me Documentation](https://github.com/NHLGames/NHLGames/blob/master/README.md)
+
 # Support
 
 ## NHLGames
