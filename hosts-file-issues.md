@@ -12,19 +12,22 @@ Hosts file location: `C:\Windows\system32\drivers\etc\`
 > After that NHLGames should be able to edit your Hosts if you run the app as an administrator (answer yes if it asks to restart with admin privileges)
 
 ### /// App can't edit the Hosts file, another process is holding it or access is denied
-#### Editing the Hosts file with command lines:
-> Open a terminal or a command line and type the following:    
-`ping powersports.ml`    
+#### Editing the Hosts file with command lines:  
+> Open a terminal or a command line by typing in windows menu:   
+> `command prompt`   
+> 
+> In the command prompt, type the following:    
+> `ping powersports.ml`    
 > 
 > The response should give you the IP address to use for the hosts entry.   
 To edit your hosts file, do the following:
-> - Open Notepad as Administrator (right-click -> Run as Administrator)     
-> - Browse to C:\Windows\system32\drivers\etc\ and open "hosts"
-> - Add or modify the line that looks like this:   
-`xxx.xxx.xxx.xxx mf.svc.nhl.com`
-> - Replace `xxx.xxx.xxx.xxx` by the IP address that you got by using ping command above.
-> 
-> (source: [StevensNJD4](https://github.com/StevensNJD4))
+> - Press the start button, paste: 
+> `notepad C:\Windows\System32\drivers\etc\hosts`
+> - Press Ctrl+Shift+Enter (to run it as an administrator)    
+> - Add or modify the line that looks like this: `xxx.xxx.xxx.xxx mf.svc.nhl.com`
+> - Replace `xxx.xxx.xxx.xxx` by the IP address that you got earlier.
+> - Save the Hosts file **but make sure** the filename is **hosts**, *not hosts.txt*, and the file type is **All Files (\*.\*)**, *not Text Documents (\*.txt)*
+
 #### Editing the Hosts file with NHLGames:
 > Open NHLGames and go in Settings tab and select the "Hosts file" drop down list. There are some hosts file actions in this list that you can activate by clicking *GO*:
 > - Select action *Copy to clipboard the authentication bypass line*
