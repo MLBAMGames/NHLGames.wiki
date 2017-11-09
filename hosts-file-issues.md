@@ -12,6 +12,15 @@ Hosts file location: `C:\Windows\system32\drivers\etc\`
 > After that NHLGames should be able to edit your Hosts if you run the app as an administrator (answer yes if it asks to restart with admin privileges)
 
 ### /// App can't edit the Hosts file, another process is holding it or access is denied
+
+#### Editing the Hosts file with NHLGames:
+> Open NHLGames and go in Settings tab and select the "Hosts file" drop down list. There are some hosts file actions in this list that you can activate by clicking *GO*:
+> - Select action *Copy to clipboard the authentication bypass line*
+> - Select action *View Hosts file content in Notepad* (or *Open Hosts file location* and select Notepad)
+> - Paste the line using *CTRL+V* (or right-click > paste)
+> - Save the Hosts file **but make sure** the filename is **hosts**, *not hosts.txt*, and the file type is **All Files (\*.\*)**, *not Text Documents (\*.txt)*
+> - Test the file by selecting the hosts action in NHLGames *Test if the NHL.tv authentication bypass works*
+
 #### Editing the Hosts file with command lines:  
 > Open a terminal or a command line by typing in windows menu:   
 > `command prompt`   
@@ -27,11 +36,3 @@ To edit your hosts file, do the following:
 > - Add or modify the line that looks like this: `xxx.xxx.xxx.xxx mf.svc.nhl.com`
 > - Replace `xxx.xxx.xxx.xxx` by the IP address that you got earlier.
 > - Save the Hosts file **but make sure** the filename is **hosts**, *not hosts.txt*, and the file type is **All Files (\*.\*)**, *not Text Documents (\*.txt)*
-
-#### Editing the Hosts file with NHLGames:
-> Open NHLGames and go in Settings tab and select the "Hosts file" drop down list. There are some hosts file actions in this list that you can activate by clicking *GO*:
-> - Select action *Copy to clipboard the authentication bypass line*
-> - Select action *View Hosts file content in Notepad* (or *Open Hosts file location* and select Notepad)
-> - Paste the line using *CTRL+V* (or right-click > paste)
-> - Save the Hosts file **but make sure** the filename is **hosts**, *not hosts.txt*, and the file type is **All Files (\*.\*)**, *not Text Documents (\*.txt)*
-> - Test the file by selecting the hosts action in NHLGames *Test if the NHL.tv authentication bypass works*
