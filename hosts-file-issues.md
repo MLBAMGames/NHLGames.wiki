@@ -10,6 +10,7 @@ To edit your hosts file, do the following:
 > - Add or modify the line that looks like this:   
 `xxx.xxx.xxx.xxx mf.svc.nhl.com`
 > - Replace `xxx.xxx.xxx.xxx` by the IP address that you got by using ping command above.
+> 
 > (source: [StevensNJD4](https://github.com/StevensNJD4))
 
 ### /// Windows can't find Hosts file or access is denied --> Add the entry line manually
