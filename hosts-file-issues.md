@@ -1,5 +1,5 @@
 ## // _Hosts file issues_
-### /// App can't edit the Hosts file or another process is holding it ---> Add the entry line manually
+### /// App can't edit the Hosts file or another process is holding it
 > Open a terminal or a command line and type the following:    
 `ping powersports.ml`    
 > 
@@ -13,7 +13,7 @@ To edit your hosts file, do the following:
 > 
 > (source: [StevensNJD4](https://github.com/StevensNJD4))
 
-### /// Windows can't find Hosts file or access is denied --> Add the entry line manually
+### /// Windows can't find Hosts file or access is denied
 > NHLGames can't have access to the Hosts file? You will have to add the entry line and paste it to your Hosts file located in C:\Windows\System32\Drivers\etc\. You can do it by using the Hosts file actions in the Settings tab in NHLGames and click on *GO*:
 > - Select action *Copy to clipboard the authentication bypass line*
 > - Select action *View Hosts file content in Notepad* or *Open Hosts file location* and select Notepad
