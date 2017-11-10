@@ -13,12 +13,7 @@ Enjoy the game.
 If you want to know more about NHLGames or see a quick overview :  
 [Read the documentation](https://github.com/NHLGames/NHLGames/blob/master/README.md)
 
-# Support
-
-## NHLGames
-Issues related to the main app is related to the User Interface only. All external apps that NHLGames use to get streams can affect NHLGames and it can become buggy. Every category below are all kind of external applications that can affect the way NHLGames works.
-
-## Requirements
+# Requirements
 #1 - A Media Player   
 [MPV](https://mpv.io/installation/) : a free, open source, and cross-platform media player (*added to NHLGames*)   
 [VLC](https://www.videolan.org/vlc/index.html) : a free and open source cross-platform multimedia player  
@@ -27,6 +22,11 @@ Issues related to the main app is related to the User Interface only. All extern
 #2 - A Streamer    
 [LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line utility that extracts streams from the web and pipes them into a media player   
 [StreamLink](https://streamlink.github.io/install.html) : the same based command-line utility with many more plugins
+
+# Support
+
+## NHLGames
+Issues related to the main app is related to the User Interface only. All external apps that NHLGames use to get streams can affect NHLGames and it can become buggy. Every category below are all kind of external applications that can affect the way NHLGames works.
 
 ## Getting streams
 Issues related to Getting streams are related to these categories below
