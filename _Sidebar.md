@@ -1,3 +1,5 @@
+## Issues
+
 ### // *NHLGames UI*
 * [App won't start](app-wont-start)
 * [App can't edit Hosts file](hosts-file-issues)
