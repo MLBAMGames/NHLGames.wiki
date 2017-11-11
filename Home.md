@@ -9,7 +9,7 @@ Click on a stream link inside the game panel.
 Enjoy the game.   
 
 If you want to know more about NHLGames or see a quick overview :  
-[Read the documentation](https://github.com/NHLGames/NHLGames/blob/master/README.md)
+[Read the guide/documentation](https://github.com/NHLGames/NHLGames/blob/master/README.md)
 
 # Requirements
 #1 - A Media Player   
