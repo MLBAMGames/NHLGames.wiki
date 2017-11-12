@@ -14,6 +14,9 @@
 > - livestreamer.exe (or) streamlink.exe
 > - mpv.exe (or) mpc.exe (or) vlc.exe (depends on which media player you use)
 
+### /// Use the alternate CDN (Content Delivery Network)
+> If a specific stream does not work, but others work, you might want to turn on "Use the alternate network". NHLGames will switch from using Akamai to Level 3.
+
 ### /// Check your antivirus, windows defender or malware bytes
 > If our app is blocked by your firewall or any software protection, it won't be able to get the stream url.    
 > Also, if the streamer (livestreamer.exe / streamlink.exe) is blocked or in quarantine it won't be able to stream it to your media player.    
