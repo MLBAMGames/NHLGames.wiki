@@ -6,7 +6,7 @@
 * [Games won't record](games-wont-record)
 
 ### // *Getting streams*
-  * [Games won't load](games-wont-load)
+  * [Games without streams](games-without-streams)
   * [Testing Hosts file fails](hosts-file-issues)
 
 ### // *Watching streams*
