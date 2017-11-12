@@ -14,6 +14,6 @@
   * [No playback](no-playback)
   * [Player is lagging](player-is-lagging)
   * [MPC No audio](mpc-no-audio)
-  * [Starting wrong game](starting-wrong-game)
+  * [Streaming wrong game](streaming-wrong-game)
 
 
