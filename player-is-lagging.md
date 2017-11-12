@@ -2,6 +2,9 @@
 ### /// Are you using a laptop on power saver mode ? --> use Performance mode
 > Streaming games needs processor time and network bandwidth, so your laptop has to be set to *High Performance* mode.
 
+### /// Select an lower stream quality
+> Sometimes lowering the stream quality helps getting a flawless stream. Specially when all games are Live, the servers get hit by all users streaming games at the same time and requesting content. To set a lower quality, go to NHLGames Settings > Stream Quality.
+
 ### /// Enable caching in your player
 > Go to NHLGames Settings and Enable Players args, then add this line inside the text box.     
 > `--cache XXXX`
