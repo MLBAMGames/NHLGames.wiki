@@ -4,7 +4,7 @@
 > Go to Settings and select the Hosts Actions: **Test if the NHL.tv authentification bypass works**     
 > Click on *Go* to check if your Hosts file has been successfully modified by NHLGames.  
 >   
-> If it shows *Failure*, you won't be able to see a stream until you fix your [Windows Hosts file](hosts-file-issues).
+> If it shows *Failure*, you won't be able to see a stream until you fix your [Windows Hosts file](hosts-file).
 
 ### /// Open the Task Manager and kill processes
 > A process might still be running in the background. You will have to terminate it.    
