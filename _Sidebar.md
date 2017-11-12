@@ -11,9 +11,9 @@
 
 ### // *Watching streams*
   * [Games won't start](games-wont-start)
+  * [Streaming wrong game](streaming-wrong-game)
   * [No playback](no-playback)
   * [Player is lagging](player-is-lagging)
   * [MPC No audio](mpc-no-audio)
-  * [Streaming wrong game](streaming-wrong-game)
 
 
