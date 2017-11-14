@@ -4,6 +4,7 @@
 * [App won't start](app-wont-start)
 * [App can't edit Hosts file](hosts-file)
 * [Games won't record](games-wont-record)
+* [Settings won't save](settings-wont-save)
 
 ### // *Getting streams*
   * [Games without streams](games-without-streams)
