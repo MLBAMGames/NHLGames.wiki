@@ -3,7 +3,6 @@ NHLGames does not have access to the Hosts file? You will have to add the entry 
 
     Disable your anti-virus or other software like malwarebytes will doing these steps
     Hosts file location: `C:\Windows\system32\drivers\etc\`   
-*(Also in NHLGames settings using the action "Open Hosts file location" in the drop down list "Hosts file")*
 
 ### /// Hosts file is protected and cannot be modified
 > You will have to give administrator access to NHLGames, there are two ways:
