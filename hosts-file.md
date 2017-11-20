@@ -6,7 +6,7 @@ NHLGames does not have access to the Hosts file? You will have to add the entry 
 
 ### /// Hosts file is protected and cannot be modified
 > You will have to give administrator access to NHLGames, there are two ways:
-> - Right-click on NHLGames and select *Run as an administrator* (answer yes if it asks to restart with admin privileges)  
+> - Right-click on NHLGames.exe and select *Run as an administrator* (answer yes if it asks to restart with admin privileges)  
 > - Change the permissions (details below)
 > 
 > Using an administrator account (or might work with a user account), browse to C:\Windows\system32\drivers\etc\ and right-click on `Hosts`, then "Properties" > "Security" > "Edit", select the "users" account or your user account (same as the one that appears when you hit `Windows + L`), then check "Allow, Full control", click on both "OK" to close the opened windows. After that NHLGames should be able to edit your Hosts.   
