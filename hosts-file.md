@@ -5,9 +5,13 @@ Hosts file location: `C:\Windows\system32\drivers\etc\`
 *(Also in NHLGames settings using the action "Open Hosts file location" in the drop down list "Hosts file")*
 
 ### /// Hosts file is protected and cannot be modified
-> Using an administrator account (or might work with a user account), browse to C:\Windows\system32\drivers\etc\ and right-click on `Hosts`, then "Properties" > "Security" > "Edit", select the "users" account or your user account (same as the one that appears when you hit `Windows + L`), then check "Allow, Full control", click on both "OK" to close the opened windows. 
-![image](https://user-images.githubusercontent.com/23088305/32588351-2443f496-c4dc-11e7-97f4-b86e5ea66789.png)
-> After that NHLGames should be able to edit your Hosts if you run the app as an administrator (answer yes if it asks to restart with admin privileges)
+You will have to give administrator access to NHLGames, there are two ways:
+> - Right-click on NHLGames and select *Run as an administrator* (answer yes if it asks to restart with admin privileges)  
+> - Change the permissions (details below)
+> 
+> Using an administrator account (or might work with a user account), browse to C:\Windows\system32\drivers\etc\ and right-click on `Hosts`, then "Properties" > "Security" > "Edit", select the "users" account or your user account (same as the one that appears when you hit `Windows + L`), then check "Allow, Full control", click on both "OK" to close the opened windows. After that NHLGames should be able to edit your Hosts.   
+![image](https://user-images.githubusercontent.com/23088305/32588351-2443f496-c4dc-11e7-97f4-b86e5ea66789.png)   
+
 
 ### /// App can't edit the Hosts file, another process is using it or access is denied
 
