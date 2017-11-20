@@ -5,7 +5,7 @@ Hosts file location: `C:\Windows\system32\drivers\etc\`
 *(Also in NHLGames settings using the action "Open Hosts file location" in the drop down list "Hosts file")*
 
 ### /// Hosts file is protected and cannot be modified
-You will have to give administrator access to NHLGames, there are two ways:
+> You will have to give administrator access to NHLGames, there are two ways:
 > - Right-click on NHLGames and select *Run as an administrator* (answer yes if it asks to restart with admin privileges)  
 > - Change the permissions (details below)
 > 
