@@ -28,7 +28,7 @@ NHLGames does not have access to the Hosts file? You will have to add the entry 
 > `command prompt`   
 > 
 > In the command prompt, type the following:    
-> `ping powersports.ml`    
+> `ping nhl.freegamez.gq`    
 > 
 > The response should give you the IP address to use for the hosts entry.   
 To edit your hosts file, do the following:
