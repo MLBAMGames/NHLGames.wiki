@@ -1,6 +1,4 @@
 ## // _Player is lagging_
-### /// Are you using a laptop on power saver mode ? --> use Performance mode
-> Streaming games needs processor time and network bandwidth, so your laptop has to be set to *High Performance* mode.
 
 ### /// Select a lower stream quality
 > Sometimes lowering the stream quality helps getting a flawless stream. Specially when all games are Live, the servers get hit by all users streaming games at the same time and requesting content. To set a lower quality, go to NHLGames Settings > Stream Quality.
@@ -16,6 +14,9 @@
 > `--hls-segment-threads X`     
 >    
 > Value `X` goes from 1 to 10. A value of 2 or 4 should be enough.
+
+### /// Are you using a laptop on power saver mode ? --> use Performance mode
+> Streaming games needs processor time and network bandwidth, so your laptop has to be set to *High Performance* mode.
 
 ### /// Try to disable Windows auto tuning level
 > Open Command Prompt and type:   
