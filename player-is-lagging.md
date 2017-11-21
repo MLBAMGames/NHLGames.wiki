@@ -24,9 +24,3 @@
 >     
 > If this impacts your connection and you want to return to the default value, type:    
 > `netsh int tcp set global autotuninglevel=normal`
-
-### /// Are you using VLC 3.0 ? --> use 2.2.4
-> If you run VLC 3.0 and it's stuttering, lagging or not rendering well, go back to the most stable version 2.2.4:
-> - [x86 (VLC 2.2.4 32bits exe)](https://download.videolan.org/pub/videolan/vlc/2.2.4/win32/vlc-2.2.4-win32.exe)
-> - [x64 (VLC 2.2.4 64bits exe)](https://download.videolan.org/pub/videolan/vlc/2.2.4/win64/vlc-2.2.4-win64.exe)
-> - [VLC 2.2.4 path](https://download.videolan.org/pub/videolan/vlc/2.2.4/)
