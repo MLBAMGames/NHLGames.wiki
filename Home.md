@@ -24,11 +24,9 @@ If you want to know more about NHLGames or see a quick overview :
 # Support
 
 ## NHLGames
-Issues related to the main app is related to the User Interface only. All external apps that NHLGames use to get streams can affect NHLGames and it can become buggy. Every category below are all kind of external applications that can affect the way NHLGames works.
+User Interface only. All external apps that NHLGames use to get streams can affect NHLGames and it can become buggy. Every category below are all kind of external applications that can affect the way NHLGames works.
 
 ## Getting streams
-Issues related to Getting streams are related to these categories below
-
 ### NHL API
 We also use the official NHL API server to get infos about games and to find streams, so if NHL updates their API, it can also affect NHLGames.
 
@@ -36,8 +34,6 @@ We also use the official NHL API server to get infos about games and to find str
 We use a server to decode NHL streams to let you access their streams and sometimes our server has its own issues that can affect NHLGames. To give you access to NHL, this server has to be identify by your PC has the official NHL server. To fake it, NHLGames use the Windows Hosts file and if your computer does not let NHLGames write an entry line to it, you won't be able to stream games.
 
 ## Watching streams
-Issues related to Watching streams are related to these categories below
-
 ### Streamer
 Having a media player set is not enough! To stream games we use a streamer to send data to your media player, this streamer is a free open source external app that we add to the archive but do not support. The one we provide with NHLGames is [LiveStreamer](http://docs.livestreamer.io/), we also suppport [StreamLink](https://streamlink.github.io/). Make sure that you have a streamer path set in Settings.
 
