@@ -25,6 +25,10 @@ If you want to know more about NHLGames or see a quick overview :
 
 ## NHLGames
 User Interface only. All external apps that NHLGames use to get streams can affect NHLGames and it can become buggy. Every category below are all kind of external applications that can affect the way NHLGames works.
+* [App won't start](app-wont-start)
+* [App can't edit Hosts file](hosts-file)
+* [Games won't record](games-wont-record)
+* [Settings won't save](settings-wont-save)
 
 ## Getting streams
 ### NHL API
