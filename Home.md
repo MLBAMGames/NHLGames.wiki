@@ -43,6 +43,11 @@ We use a server to decode NHL streams to let you access their streams and someti
 ## Watching streams
 ### Streamer
 Having a media player set is not enough! To stream games we use a streamer to send data to your media player, this streamer is a free open source external app that we add to the archive but do not support. The one we provide with NHLGames is [LiveStreamer](http://docs.livestreamer.io/), we also suppport [StreamLink](https://streamlink.github.io/). Make sure that you have a streamer path set in Settings.
+  * [Games won't start](games-wont-start)
+  * [Streaming wrong game](streaming-wrong-game)
 
 ### Media players
 If you have issues with one player you can try another player at any time by choosing another player in the Settings tab in the app under the Players section. Just make sure your choosen player is installed and the path is set in the settings tab. No need to download MPV, it comes with NHLGames and should work.
+  * [No playback](no-playback)
+  * [Player is lagging](player-is-lagging)
+  * [MPC No audio](mpc-no-audio)
