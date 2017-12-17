@@ -7,7 +7,8 @@
 > Go to NHLGames Settings, select VLC as your player and Enable Streamer args, then add this line inside the text box.   
 > `--hls-live-edge=XXXX` 
 >
-> Value `XXXX` is a value in minutes at times 12. Example, game started at 7pm, its 8pm now, so 60 x 12 = 720   
+> Value `XXXX` is a value in minutes at times 12.   
+> Example, game started at 7pm, its 8pm now, so 60 x 12 = 720   
 > Note: Turning the output on and just play the file in VLC as it's downloading so you can skip through commercials   
 > Credit to : [phantic17](http://www.reddit.com/u/phantic17)
 
