@@ -6,8 +6,8 @@
 * [Games won't record](games-wont-record)
 * [Settings won't save](settings-wont-save)
 
-### // *Getting streams*
-  * [Not getting games list](not-getting-games-list)
+### // *Getting games*
+  * [Can't get game list](cant-get-game-list)
   * [Games without streams](games-without-streams)
   * [Testing Hosts file fails](hosts-file)
 
