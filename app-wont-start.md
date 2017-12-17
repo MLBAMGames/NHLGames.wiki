@@ -2,8 +2,8 @@
 
 ### /// Red message box about No Internet Access/No Config file and app closes
 > - Check if you have access to Internet.
-> - Make sure that it can ping our domain. Open command tool (cmd.exe) and type `ping OUR.SERVER.DOMAIN`. You can get one of our domain by opening NHLGames.exe.config with Notepad add find the `ServerList` line, every domain is separated by `;`. Set manually the domain that works for you by changing the `value` of the `SelectedServer` line.
-> - Make sure that Windows Defender, your antivirus, your firewall or any other protection tool did not blocked NHLGames or removed app files from NHLGames folder.
+> - Make sure that it can ping our domain. Open command tool (cmd.exe) and type `ping OUR.SERVER.DOMAIN`. You can get one of our domain by opening NHLGames.exe.Config with Notepad add find the `ServerList` line, every domain is separated by `;`. Set manually the domain that works for you by changing the `value` of the `SelectedServer` line.
+> - Make sure that Windows Defender, your antivirus, your firewall or any other protection tool did not blocked NHLGames or removed app files from NHLGames folder (like NHLGames.exe.Config file)
 
 ### /// Application error --> Download Microsoft .NET Framework 4.5
 > If you get an error that says ***Failed to initialize NHLGames.exe*** when trying to open NHLGames. That means you have to:
