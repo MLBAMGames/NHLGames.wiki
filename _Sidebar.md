@@ -7,6 +7,7 @@
 * [Settings won't save](settings-wont-save)
 
 ### // *Getting streams*
+  * [Blue spinner doesn't stop](blue-spinner-doesnt-stop)
   * [Games without streams](games-without-streams)
   * [Testing Hosts file fails](hosts-file)
 
