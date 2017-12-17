@@ -9,8 +9,8 @@
 >
 > Value `XXXX` is a value in minutes at times 12.   
 > Example, game started at 7pm, its 8pm now, so 60 x 12 = 720   
-> Tip: Turn the output on and just play the file in VLC as it's downloading so you can skip through commercials   
-> Credit to: [phantic17](http://www.reddit.com/u/phantic17)
+Tip: Turn the output on and just play the file in VLC as it's downloading so you can skip through commercials   
+Credit to: [phantic17](http://www.reddit.com/u/phantic17)
 
 ### /// Enable caching in your player
 > Go to NHLGames Settings and Enable Players args, then add this line inside the text box.     
