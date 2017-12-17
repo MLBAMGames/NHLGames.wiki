@@ -1,4 +1,10 @@
 ## // _App won't start_
+
+### /// Red message box and app closes
+> - Check if you have access to Internet.
+> - If you use a Virtual Private Network, make sure that it can ping our domain. Open command tool (cmd.exe) and type `ping nhl.freegamez.gq` if you get all packages your VPN can reach our server.
+> - Make sure that Windows Defender, your antivirus, your firewall or any other protection tool did not blocked NHLGames or removed app files from NHLGames folder.
+
 ### /// Application error --> Download Microsoft .NET Framework 4.5
 > If you get an error that says ***Failed to initialize NHLGames.exe*** when trying to open NHLGames. That means you have to:
 > - Download and install [Microsoft .NET Framework 4.5](https://www.microsoft.com/en-ca/download/details.aspx?id=30653) or up
