@@ -1,8 +1,8 @@
 ## // _App won't start_
 
-### /// Red message box and app closes
+### /// Red message box about No Internet Access/No Config file and app closes
 > - Check if you have access to Internet.
-> - If you use a Virtual Private Network, make sure that it can ping our domain. Open command tool (cmd.exe) and type `ping nhl.freegamez.gq` if you get all packages your VPN can reach our server.
+> - Make sure that it can ping our domain. Open command tool (cmd.exe) and type `ping OUR.SERVER.DOMAIN`. You can get one of our domain by opening NHLGames.exe.config with Notepad add find the `ServerList` line, every domain is separated by `;`. Set manually the domain that works for you by changing the `value` of the `SelectedServer` line.
 > - Make sure that Windows Defender, your antivirus, your firewall or any other protection tool did not blocked NHLGames or removed app files from NHLGames folder.
 
 ### /// Application error --> Download Microsoft .NET Framework 4.5
