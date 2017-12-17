@@ -1,4 +1,4 @@
-## // _Player is lagging_
+## // _Games are lagging_
 
 ### /// Select a lower stream quality
 > Sometimes lowering the stream quality helps getting a flawless stream. Specially when all games are Live, the servers get hit by all users streaming games at the same time and requesting content. To set a lower quality, go to NHLGames Settings > Stream Quality.
