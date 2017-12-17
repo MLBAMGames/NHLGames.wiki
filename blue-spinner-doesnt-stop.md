@@ -1,1 +1,2 @@
-asad
+## // _Blue spinner doesn't stop_
+> The app sends many web requests at the same time to get games list faster. Some slower computers are loosing tracks of these requests after too many refreshes.So, if the spinner keeps spinning for more than 10 seconds, just restart the app.
