@@ -37,6 +37,7 @@ We also use the official NHL API server to get infos about games and to find str
 ### Server & Hosts file
 We use a server to decode NHL streams to let you access their streams and sometimes our server has its own issues that can affect NHLGames. To give you access to NHL, this server has to be identify by your PC has the official NHL server. To fake it, NHLGames use the Windows Hosts file and if your computer does not let NHLGames write an entry line to it, you won't be able to stream games.
 
+  * [Blue spinner doesn't stop](blue-spinner-doesnt-stop)
   * [Games without streams](games-without-streams)
   * [Testing Hosts file fails](hosts-file)
 
