@@ -3,6 +3,14 @@
 ### /// Select a lower stream quality
 > Sometimes lowering the stream quality helps getting a flawless stream. Specially when all games are Live, the servers get hit by all users streaming games at the same time and requesting content. To set a lower quality, go to NHLGames Settings > Stream Quality.
 
+### /// Start games behind live streams
+> Go to NHLGames Settings, select VLC as your player and Enable Streamer args, then add this line inside the text box.   
+> `--hls-live-edge=XXX where XXXX` 
+>
+> Value `XXXX` is a value in minutes at times 12. Example, game started at 7pm, its 8pm now, so 60 x 12 = 720   
+> Note: Turning the output on and just play the file in VLC as it's downloading so you can skip through commercials   
+> Credit to : [phantic17](http://www.reddit.com/u/phantic17)
+
 ### /// Enable caching in your player
 > Go to NHLGames Settings and Enable Players args, then add this line inside the text box.     
 > `--cache XXXX`
