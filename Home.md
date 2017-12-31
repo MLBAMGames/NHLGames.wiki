@@ -51,4 +51,5 @@ Having a media player set is not enough! To stream games we use a streamer to se
 If you have issues with one player you can try another player at any time by choosing another player in the Settings tab in the app under the Players section. Just make sure your choosen player is installed and the path is set in the settings tab. No need to download MPV, it comes with NHLGames and should work.
   * [No playback](no-playback)
   * [Games are lagging](games-are-lagging)
-  * [MPC No audio](mpc-no-audio)
+  * [MPC no audio](mpc-no-audio)
+  * [MPV all controls](mpv-all-controls)
