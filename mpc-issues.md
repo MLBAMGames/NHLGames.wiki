@@ -1,4 +1,5 @@
-## // _MPC no audio_
+## // _MPC issues_
+
 ### /// MPC no audio --> Increase stream analysis duration
 > You will need to do the following to fix audio:    
 > View > Options > Internal Filters > Splitter   
