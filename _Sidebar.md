@@ -16,7 +16,7 @@
   * [Streaming wrong game](streaming-wrong-game)
   * [No playback](no-playback)
   * [Games are lagging](games-are-lagging)
-  * [MPC no audio](mpc-no-audio)
-  * [MPV all controls](mpv-all-controls)
+  * [MPC issues](mpc-issues)
+  * [MPV issues](mpv-issues)
 
 
