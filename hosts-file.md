@@ -38,3 +38,10 @@ To edit your hosts file, do the following:
 > - Add or modify the line that looks like this: `xxx.xxx.xxx.xxx mf.svc.nhl.com`
 > - Replace `xxx.xxx.xxx.xxx` by the IP address that you got earlier.
 > - Save the Hosts file **but make sure** the filename is **hosts**, *not hosts.txt*, and the file type is **All Files (\*.\*)**, *not Text Documents (\*.txt)*
+
+### /// App can't find the Hosts file --> Create one
+> If you get an error about not being able to find the hosts file, it might be because you don't have any or the app can't find the right one. Make sure that you have the hosts file there, ~not hosts.txt~, in your windows directory `C:\WINDOWS\system32\drivers\etc\`.
+>
+> Otherwise, type `cmd` in the start menu, right click on it and run it as an administrator, then paste this command into the console to create an empty hosts file:
+>
+> `echo > C:\WINDOWS\system32\drivers\etc\hosts`
