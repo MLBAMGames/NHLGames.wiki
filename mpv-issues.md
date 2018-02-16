@@ -17,4 +17,4 @@
 > Fullscreen: `f / double-click`
 
 ### /// _MPV no video, just audio_
-> MPV team decided to use your GPU for better performance, normally media player don't use your graphic card that much, but MPV newest version does and so you need to update your graphic card driver. Install the latest version of your graphics drivers. It's best if you get the drivers from your GPU vendor rather than using the ones from Windows Update.
+> MPV team decided to use your GPU for better performance, normally media player don't use your graphic card that much, but MPV newest version does and so you need to update your graphic card driver. Install the latest version of your graphics drivers. It's best if you get the drivers from your GPU vendor rather than using the ones from Windows Update. You can also just switch from MPV to VLC or MPC-HC
