@@ -1,5 +1,8 @@
 ## // _MPV issues_
 
+### /// _MPV no video, just audio --> Update needed_
+> MPV team decided to use your GPU for better performance, normally media player don't use your graphic card that much, but MPV newest version does and so you need to update your graphic card driver. At first, try to run the update file that we added to NHLGames in `mpv\updater.bat`, run it as an administrator. Or, install the latest version of your graphics drivers. It's best if you get the drivers from your GPU vendor rather than using the ones from Windows Update. You can also just switch from MPV to VLC or MPC-HC
+
 ### /// _Error 216 (player failed to start) / 193 (not a valid Win32 app) --> Wrong mpv version_
 > NHLGames comes with the common version of MPV, the 64 bits version. If you get the error 216, it means that your computer is a 32 bits system and you will have to download MPV 32 bits. Download it and extract the mpv folder somewhere that you will remember because you will have to set the same path to the .exe file every time you update NHLGames. Set the MPV path in Settings.    
 > 
@@ -15,6 +18,3 @@
 > Volume up: `0`   
 > Pause: `space / right-click`    
 > Fullscreen: `f / double-click`
-
-### /// _MPV no video, just audio_
-> MPV team decided to use your GPU for better performance, normally media player don't use your graphic card that much, but MPV newest version does and so you need to update your graphic card driver. At first, try to run the update file that we added to NHLGames in `mpv\updater.bat`, run it as an administrator. Or, install the latest version of your graphics drivers. It's best if you get the drivers from your GPU vendor rather than using the ones from Windows Update. You can also just switch from MPV to VLC or MPC-HC
