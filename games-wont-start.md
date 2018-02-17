@@ -1,5 +1,5 @@
 ## // _Games won't start_
-### /// Check your Hosts file
+### /// _Check your Hosts file_
 > If you clicked on a stream and nothing starts after the loading spinner has disappeared.    
 > Go to Settings and select the Hosts Actions: **Test if the NHL.tv authentification bypass works**     
 > Click on *Go* to check if your Hosts file has been successfully modified by NHLGames.  
