@@ -24,6 +24,7 @@
 > - In the list, select Internet Protocol Version 4 (TCP/IPv4), then select Properties
 > - Click on Use the following DNS server addresses, then set the Preferred DNS server to `8.8.8.8`, that's a Google DNS\*.
 > - Close everything by clicking on Ok and you are set.
+> 
 > \*Google DNS, if you don't trust me you can check it out online by googling `http://8.8.8.8`
 
 ### /// Use the alternate CDN (Content Delivery Network)
