@@ -21,7 +21,7 @@
 > If our app is blocked by your firewall or any software protection, it won't be able to get the stream url.    
 > Also, if the streamer (livestreamer.exe / streamlink.exe) is blocked or in quarantine it won't be able to stream it to your media player.    
 >     
-> You might be want to try a different streamer or a different version to see what it's working best for you.
+> You might want to try a different streamer or a different version to see what it's working best for you.
 > - [Livestreamer](http://docs.livestreamer.io/install.html)
 > - [Streamlink](https://streamlink.github.io/install.html)
 
