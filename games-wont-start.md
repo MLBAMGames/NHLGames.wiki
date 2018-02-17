@@ -6,7 +6,7 @@
 >   
 > If it shows *Failure*, you won't be able to see a stream until you fix your [Windows Hosts file](hosts-file).
 
-### /// Open the Task Manager and kill processes
+### /// _Open the Task Manager and kill processes_
 > A process might still be running in the background. You will have to terminate it.    
 > Press all together *CTRL+SHIFT+ESC*, your task manager will open.    
 > Go to *Processes* and order processes by name, by clicking on *Image Name*.    
@@ -14,7 +14,7 @@
 > - livestreamer.exe (or) streamlink.exe
 > - mpv.exe (or) mpc.exe (or) vlc.exe (depends on which media player you use)
 
-### /// No video with mpv, warning "Starting stream failed" with others
+### /// _No video with mpv, warning "Starting stream failed" with others_
 > If you can't get the stream to start with mpv or you get the error `Warning: Starting stream failed. Make sure your player and streamer are set or try to use a different quality in settings, so it will try another stream.` with vlc and mpc-hc, the cause might be a DNS issue. That means your Domain Name Server can't find the IP (xxx.xxx.xxx.xxx) related to our domain server. You can resolve this issue by replacing your old DNS server IP by a Google DNS. On Windows 10: 
 > - Right click on Windows Start Menu and select Network Connections
 > - On the left side of the window, select Ethernet
@@ -27,10 +27,10 @@
 > 
 > \*Google DNS, if you don't trust me you can check it out online by googling `http://8.8.8.8`
 
-### /// Use the alternate CDN (Content Delivery Network)
+### /// _Use the alternate CDN (Content Delivery Network)_
 > If a specific stream does not work, but others work, you might want to turn on "Use the alternate network". NHLGames will switch from using Akamai to Level 3.
 
-### /// Check your antivirus, windows defender or malware bytes
+### /// _Check your antivirus, windows defender or malware bytes_
 > If our app is blocked by your firewall or any software protection, it won't be able to get the stream url.    
 > Also, if the streamer (livestreamer.exe / streamlink.exe) is blocked or in quarantine it won't be able to stream it to your media player.    
 >     
@@ -38,7 +38,7 @@
 > - [Livestreamer](http://docs.livestreamer.io/install.html)
 > - [Streamlink](https://streamlink.github.io/install.html)
 
-### /// Check for running background processes that did not end
+### /// _Check for running background processes that did not end_
 > If you press *CTRL+SHIFT+ESC* and go to *Processes* and find a running process named:   
 > livestreamer.exe, streamlink.exe, mpv.exe, mpc.exe or vlc.exe.    
 > Right click on these and click on *End task*.
