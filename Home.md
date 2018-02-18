@@ -17,9 +17,9 @@ If you want to know more about NHLGames or see a quick overview :
 [VLC](https://www.videolan.org/vlc/index.html) : a free and open source cross-platform multimedia player     
 [MPC](https://mpc-hc.org/downloads/) : an extremely light-weight, open source media player    
 
-**A Streamer**       
-[StreamLink](https://streamlink.github.io/install.html) : the same based command-line utility with many more plugins       
+**A Streamer**             
 [LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line utility that extracts streams from the web and pipes them into a media player    
+[StreamLink](https://streamlink.github.io/install.html) : the same based command-line utility with many more plugins 
 
 # Support
 
