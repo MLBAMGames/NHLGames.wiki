@@ -41,7 +41,7 @@ If you want to know more about NHLGames or see a quick overview :
 ### Media players issues
   * [No playback](no-playback)
   * [Games are lagging](games-are-lagging)
-  * [MPC issues](mpc-issues)
+  * [MPC-HC issues](mpchc-issues)
   * [MPV issues](mpv-issues)
 
 ### Streamer issues
