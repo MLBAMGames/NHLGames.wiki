@@ -18,8 +18,8 @@ If you want to know more about NHLGames or see a quick overview :
 [MPC](https://mpc-hc.org/downloads/) : an extremely light-weight, open source media player    
 
 **A Streamer**             
-[LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line utility that extracts streams from the web and pipes them into a media player    
-[StreamLink](https://streamlink.github.io/install.html) : the same based command-line utility with many more plugins 
+[LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line tool that extracts and pipes streams into a media player    
+[StreamLink](https://streamlink.github.io/install.html) : the same based command-line tool with many more plugins 
 
 # Support
 
