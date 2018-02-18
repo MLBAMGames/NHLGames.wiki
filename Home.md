@@ -12,10 +12,10 @@ If you want to know more about NHLGames or see a quick overview :
 [Read the documentation](https://github.com/NHLGames/NHLGames/blob/master/README.md)
 
 # Requirements
-**A Media Player**     
-[MPV](https://mpv.io/installation/) : a free, open source, and cross-platform media player    
-[VLC](https://www.videolan.org/vlc/index.html) : a free and open source cross-platform multimedia player     
-[MPC](https://mpc-hc.org/downloads/) : an extremely light-weight, open source media player    
+**A Media Player (free and open source)**     
+[MPV](https://mpv.io/installation/) : a simple and powerful cross-platform media player    
+[VLC](https://www.videolan.org/vlc/index.html) : a strong and popular cross-platform multimedia player     
+[MPC](https://mpc-hc.org/downloads/) : a light-weight media player    
 
 **A Streamer**             
 [LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line tool that extracts and pipes streams into a media player    
