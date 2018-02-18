@@ -19,7 +19,7 @@ If you want to know more about NHLGames or see a quick overview :
 
 **A Streamer**       
 [StreamLink](https://streamlink.github.io/install.html) : the same based command-line utility with many more plugins       
-[LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line utility that extracts streams from the web and pipes them into a media player (*added to NHLGames*)     
+[LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line utility that extracts streams from the web and pipes them into a media player    
 
 # Support
 
