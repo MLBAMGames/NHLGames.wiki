@@ -25,7 +25,7 @@
 > Value `X` goes from 1 to 10. A value of 2 or 4 should be enough.
 
 ### /// Are you using a laptop on power saver mode ? --> use Performance mode
-> Streaming games needs processor time and network bandwidth, so your laptop has to be set to *High Performance* mode.
+> Streaming games needs processor time and network bandwidth, so your laptop has to be set to *High Performance* mode. You should have a quick access to this setting next to the clock in the task bar, click on Power Options (battery logo) and drag the track bar to Best Performance.
 
 ### /// Try to disable Windows auto tuning level
 > Open Command Prompt and type:   
