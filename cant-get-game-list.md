@@ -16,6 +16,8 @@
 >- Wireless Adapter Settings > Power Saving Mode
 >- remember the previous value then change it for Maximum Performance
 >
+> --------------
+>
 >- windows start menu
 >- search for : Device Manager
 >- expand Network adapters
