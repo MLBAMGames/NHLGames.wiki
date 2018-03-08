@@ -8,7 +8,7 @@ Choose a game that you want to watch.
 Click on a stream link inside the game panel.   
 Enjoy the game.   
 
-If you want to know more about NHLGames or see a quick overview :  
+If you want to know how to use NHLGames and get detailed info and nice tips :  
 [Read the documentation](https://github.com/NHLGames/NHLGames/blob/master/README.md)
 
 # Requirements
