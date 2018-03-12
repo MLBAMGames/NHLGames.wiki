@@ -22,3 +22,6 @@
 > Volume up: `0`   
 > Pause: `space / right-click`    
 > Fullscreen: `f / double-click`
+
+### /// _Scalling issue in fullscreen --> use auto scalling
+> If your monitor has a really high resolution and you use mpv as your default media player, you might get big blacck edges around the video when watching your games in fullscreen. Go to Settings and turn on Player args and type `--panscan=1.0`
