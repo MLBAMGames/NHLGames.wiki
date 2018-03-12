@@ -1,4 +1,5 @@
 ## // _MPV issues_
+See the complete MPV [documentation](https://mpv.io/manual/stable/)
 
 ### /// _MPV no video, just audio --> Update needed_
 > MPV team decided to use your GPU for better performance, normally media player don't use your graphic card that much, but MPV newest version does and so you need to update your graphic card driver. At first, try to run these files that we added to NHLGames, run these as an administrator (right click and select this option):   
