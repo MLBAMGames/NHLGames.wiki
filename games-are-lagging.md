@@ -4,13 +4,8 @@
 > Sometimes lowering the stream quality helps getting a flawless stream. Specially when all games are Live, the servers get hit by all users streaming games at the same time and requesting content. To set a lower quality, go to NHLGames Settings > Stream Quality.
 
 ### /// Start games behind live streams
-> Go to NHLGames Settings, select VLC as your player and Enable Streamer args, then add this line inside the text box.   
-> `--hls-live-edge=XXXX` 
->
-> Value `XXXX` is a value in minutes at times 12.   
-> Example, game started at 7pm, its 8pm now, so 60 x 12 = 720   
-> *Tip: Turn the output on and just play the file in VLC as it's downloading so you can skip through commercials*   
-> Credit to: [phantic17](http://www.reddit.com/u/phantic17)
+> Click on the red Live icon in the top left corner of the game card to select the rewind feature. It will start 5 minutes behind the live stream, unless you selected another time value in settings and it will give you a better buffer than the live stream.
+> ![image](https://user-images.githubusercontent.com/23088305/35660550-a8ccfe3e-06da-11e8-974c-141f6d3b3d31.gif)
 
 ### /// Enable caching in your player
 > Go to NHLGames Settings and Enable Players args, then add this line inside the text box.     
