@@ -35,16 +35,6 @@
 * [Donation](https://github.com/NHLGames/NHLGames/blob/master/README.md#donation)
 * [Download](https://github.com/NHLGames/NHLGames/blob/master/README.md#download)
 
-# Requirements
-**A Media Player (free and open source)**     
-[MPV](https://mpv.io/installation/) : a simple and powerful cross-platform media player    
-[VLC](https://www.videolan.org/vlc/index.html) : a strong and popular cross-platform multimedia player     
-[MPC](https://mpc-hc.org/downloads/) : a light-weight media player    
-
-**A Streamer**             
-[LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line tool that extracts and pipes streams into a media player    
-[StreamLink](https://streamlink.github.io/install.html) : the same based command-line tool with many more plugins 
-
 # Support
 
 ## NHLGames
@@ -71,3 +61,14 @@
 ### Streamer issues
   * [Games won't start](games-wont-start)
   * [Streaming wrong game](streaming-wrong-game)
+
+# Requirements
+**A Media Player (free and open source)**     
+[MPV](https://mpv.io/installation/) : a simple and powerful cross-platform media player    
+[VLC](https://www.videolan.org/vlc/index.html) : a strong and popular cross-platform multimedia player     
+[MPC](https://mpc-hc.org/downloads/) : a light-weight media player    
+
+**A Streamer**             
+[LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line tool that extracts and pipes streams into a media player    
+[StreamLink](https://streamlink.github.io/install.html) : the same based command-line tool with many more plugins 
+
