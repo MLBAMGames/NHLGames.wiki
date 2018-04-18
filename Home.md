@@ -1,5 +1,3 @@
-# NHLGames Wiki 
-
 # Documentation
 <a href="https://github.com/NHLGames/NHLGames/blob/master/README.md"><img align="right" src="https://user-images.githubusercontent.com/23088305/32590260-82591b5a-c4e7-11e7-9190-2a344776cc66.png" width=150/></a>
 
