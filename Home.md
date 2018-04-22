@@ -37,6 +37,7 @@
 
 ## NHLGames
 ### User Interface issues
+* [App not rendering](app-not-rendering)
 * [App won't start](app-wont-start)
 * [App can't edit Hosts file](hosts-file)
 * [Games won't record](games-wont-record)
