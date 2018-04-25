@@ -20,6 +20,7 @@
      * [Server Hosts Entry](https://github.com/NHLGames/NHLGames/blob/master/README.md#server-hosts-entry)
      * [Players](https://github.com/NHLGames/NHLGames/blob/master/README.md#players)
      * [Streamer](https://github.com/NHLGames/NHLGames/blob/master/README.md#streamer)
+     * [Dark theme](https://github.com/NHLGames/NHLGames/blob/master/README.md#dark-theme)
      * [Language](https://github.com/NHLGames/NHLGames/blob/master/README.md#language)
      * [Arguments](https://github.com/NHLGames/NHLGames/blob/master/README.md#arguments)
      * [Ad Detection](https://github.com/NHLGames/NHLGames/blob/master/README.md#ad-detection)
