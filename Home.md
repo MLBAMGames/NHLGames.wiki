@@ -1,5 +1,5 @@
 # Documentation
-<a href="https://github.com/NHLGames/NHLGames/blob/master/README.md"><img align="right" src="https://user-images.githubusercontent.com/23088305/39282294-c2c62732-48d6-11e8-8ede-b424d0a82535.png" /></a>
+<a href="https://github.com/NHLGames/NHLGames/blob/master/README.md"><img align="right" src="https://user-images.githubusercontent.com/23088305/39282387-37a773c6-48d7-11e8-94ca-171d5f55f0ae.png" /></a>
 
 * [First use](https://github.com/NHLGames/NHLGames/blob/master/README.md#first-use)
   * [Requirements](https://github.com/NHLGames/NHLGames/blob/master/README.md#requirements)
