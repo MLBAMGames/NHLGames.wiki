@@ -11,7 +11,7 @@ See the complete MPV [documentation](https://mpv.io/manual/stable/)
 ### /// _Error 216 (player failed to start) / 193 (not a valid Win32 app) --> Wrong mpv version_
 > NHLGames comes with the common version of MPV, the 64 bits version. If you get the error 216, it means that your computer is a 32 bits system and you will have to download MPV 32 bits. Download it and extract the mpv folder somewhere that you will remember because you will have to set the same path to the .exe file every time you update NHLGames. Set the MPV path in Settings.    
 > 
-> MPV 32 bits version: [mpv-i686-20171216-git-e1ac0c1.zip](https://github.com/NHLGames/NHLGames/files/1645103/mpv-i686-20171216-git-e1ac0c1.zip)
+> MPV 32 bits version: [mpv-i686-20180421-git-65f0825.zip](https://github.com/NHLGames/NHLGames/releases/download/untagged-1d70e0b02c467e20f6e6/mpv-i686-20180421-git-65f0825.zip)
 
 ### /// _MPV all controls_
 > You can find this same picture and the documentation (pdf) in NHLGames folder: `/NHLGames/mpv/doc/`
