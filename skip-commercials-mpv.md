@@ -1,1 +1,1 @@
-## // _Skip commercials on archived games using mpv player_
+## // _How to skip commercials when watching archived games using mpv player_
