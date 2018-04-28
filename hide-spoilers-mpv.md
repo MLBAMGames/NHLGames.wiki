@@ -1,0 +1,1 @@
+### How to avoid spoilers using mpv player
