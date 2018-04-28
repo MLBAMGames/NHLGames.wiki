@@ -1,4 +1,4 @@
-# // _How to avoid being spoiled by how long the archived game lasts _
+## // _How to avoid being spoiled by how long the archived game lasts_
 ## // _...using VLC player_
 Press `CTRL + h` to hide the status bar, this can be set as default preference in VLC settings :
 - Click `Tools -> Preferences` or press `Ctrl + P` to bring Preferences dialog box.
