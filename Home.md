@@ -35,9 +35,8 @@
 * [Download](https://github.com/NHLGames/NHLGames/blob/master/README.md#download)
 
 # How To
-* [How to avoid being spoiled by how long the archived game lasts](hide-spoilers-mpv) (mpv player / ended games)
-  > Note that you can turn off spoilers in NHL Games by using the toggle buttons in settings, under Game panel section.
-* [How to skip commercials when watching archived games](skip-commercials-mpv) (mpv player / ended games)
+* [How to avoid being spoiled by how long the archived game lasts](hide-spoilers-mpv) (mpv player)
+* [How to skip commercials when watching archived games](skip-commercials-mpv) (mpv player)
 
 # Support
 
