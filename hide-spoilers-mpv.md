@@ -1,6 +1,10 @@
+## // _How to avoid being spoiled by how long the archived game lasts using VLC player_
+Press `CTRL + h` to hide the status bar, this can be set as default preference in VLC settings :
+- Click `Tools -> Preferences` or press `Ctrl + P` to bring Preferences dialog box.
+- In `Preferences` dialog box, click `Interface` and check `Start in minimal view mode` and save.
+
 ## // _How to avoid being spoiled by how long the archived game lasts using MPV player_
 Tired of watching archived games and getting clues as to how long the game lasts, thereby indicating whether the game goes into overtime or not.
-
 
 In your NHLGames settings, scroll down to "Player Args" and enter this:    
 `--osd-level=0 --script-opts=osc-layout=slimbox,osc-valign=-1.11,osc-halign=2.7,osc-deadzonesi`
