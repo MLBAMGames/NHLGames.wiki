@@ -1,4 +1,4 @@
-## // _How to avoid being spoiled by how long the game lasts using MPV player_
+## // _How to avoid being spoiled by how long the archived game lasts using MPV player_
 Tired of watching archived games and getting clues as to how long the game lasts, thereby indicating whether the game goes into overtime or not.
 
 
