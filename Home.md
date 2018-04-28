@@ -34,6 +34,12 @@
 * [Donation](https://github.com/NHLGames/NHLGames/blob/master/README.md#donation)
 * [Download](https://github.com/NHLGames/NHLGames/blob/master/README.md#download)
 
+# How To
+### How to avoid spoilers
+Note that you can turn off spoilers in NHL Games by using the toggle buttons in settings, under Game panel section.
+* [How to avoid spoilers](hide-spoilers-mpv) (mpv player)
+* [How to skip commercials](skip-commercials-mpv) (mpv player / ended games)
+
 # Support
 
 ## NHLGames
