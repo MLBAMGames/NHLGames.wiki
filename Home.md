@@ -35,7 +35,7 @@
 * [Download](https://github.com/NHLGames/NHLGames/blob/master/README.md#download)
 
 # How To
-* [How to avoid being spoiled by how long the archived game lasts](hide-spoilers-mpv) (mpv player)
+* [How to avoid being spoiled by how long the archived game lasts](hide-spoilers-mpv)
 
 # Support
 
