@@ -36,7 +36,6 @@
 
 # How To
 * [How to avoid being spoiled by how long the archived game lasts](hide-spoilers-mpv) (mpv player)
-* [How to skip commercials when watching archived games](skip-commercials-mpv) (mpv player)
 
 # Support
 
