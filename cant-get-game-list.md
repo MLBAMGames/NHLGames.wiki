@@ -16,12 +16,4 @@
 >- Wireless Adapter Settings > Power Saving Mode
 >- remember the previous value then change it for Maximum Performance
 >
-> --------------
->
->- windows start menu
->- search for : Device Manager
->- expand Network adapters
->- select your main network adapter, it should be the one starting with a company name, like Realtek (Not "WAN" adapter)
->- right click on it, select Properties
->- select the Power Management tab
->- remember the previous value then uncheck "Allow the computer to turn off this device to save power"
+> Make sure you do your Windows Update, another is you are missing some Microsoft librairies that NHLGames needs, download .NET 4.6 or install your updates to run NHLGames properly.
