@@ -7,7 +7,7 @@
 > Your computer or the app lost track of some web requests, so you will have to restart the app.
 
 ### /// _Failed to fetch game schedule, server X seems down --> Check your internet adapter_
-> There are many reasons for this issue `Server http://statsapi.web.nhl.com/api/v1/schedule seems down`, one of these is your computer may loose Internet connection after leaving sleep mode. Here are the steps to prevent the network adapter to sleep:
+> The error will be `Server http://statsapi.web.nhl.com/api/v1/schedule seems down`, one of the reason is you did not  do your Windows Updates, download .NET 4.6 or install your updates to run NHLGames properly. Or maybe, your computer is loosing Internet connection after leaving sleep mode. Here are the steps to prevent the network adapter to sleep:
 >- windows start menu
 >- search for : Power & Sleep Settings
 >- at the title "Related settings" click on "Additional power settings"
@@ -16,4 +16,3 @@
 >- Wireless Adapter Settings > Power Saving Mode
 >- remember the previous value then change it for Maximum Performance
 >
-> Make sure you do your Windows Update, another is you are missing some Microsoft librairies that NHLGames needs, download .NET 4.6 or install your updates to run NHLGames properly.
