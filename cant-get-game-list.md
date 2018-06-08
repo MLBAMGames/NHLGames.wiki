@@ -7,10 +7,10 @@
 > Your computer or the app lost track of some web requests, so you will have to restart the app.
 
 ### /// _Failed to fetch game schedule, server X seems down --> Check your internet adapter_
-> The error prints `Server http://statsapi.web.nhl.com/api/v1/schedule seems down`.      
-> - First reason, you did not  install your Windows Updates, download [.NET 4.5](https://www.microsoft.com/en-ca/download/details.aspx?id=30653) or install your updates to run NHLGames properly.    
-> - Second reason, you have an external (third-party) software blocking NHLGames from going online [Malwarebytes, BitDefender, Free AntiVirus]. On Windows 10, Windows Defender and the firewall can be the cause, you probably flag it as a malware yourself by mistake.     
-> - Third reason, your computer is loosing Internet connection after leaving sleep mode. Here are the steps to prevent the network adapter to sleep:    
+> The error prints `Server http://statsapi.web.nhl.com/api/v1/schedule seems down`. NHLGames prints this if it can't go online, but if you are connected others reasons are:      
+> 1. You did not  install your Windows Updates, download [.NET 4.5](https://www.microsoft.com/en-ca/download/details.aspx?id=30653) or install your updates to run NHLGames properly.    
+> 2. You have an external (third-party) software blocking NHLGames from going online [Malwarebytes, BitDefender, Free AntiVirus]. On Windows 10, Windows Defender and the firewall can be the cause, you probably flag it as a malware yourself by mistake.     
+> 3. Your computer is loosing Internet connection after leaving sleep mode. Here are the steps to prevent the network adapter to sleep:    
 >     - windows start menu
 >     - search for : Power & Sleep Settings
 >     - at the title "Related settings" click on "Additional power settings"
