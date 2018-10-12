@@ -1,4 +1,4 @@
-## // _App not rendering_
+## // _App not rendering well_
 
 ### /// No images on the user interface --> High contrast Windows theme is not supported
 > NHLGames does not support High Contrast Windows theme, you will have to disable this theme in order to use NHLGames.   
