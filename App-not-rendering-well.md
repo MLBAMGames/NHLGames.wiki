@@ -6,7 +6,7 @@
 > 
 > ![image](https://user-images.githubusercontent.com/23088305/39079490-e5530f5e-44e9-11e8-8d47-9b63939c3cfd.png)
 
-## /// Appears too small --> Change the DPI settings in NHLGames.exe Properties
+### /// Appears too small --> Change the DPI settings in NHLGames.exe Properties
 > NHLGames does not support DPI ratio set on Windows, you will have to let Windows perform the scalling itself
 >
 > ![image](https://user-images.githubusercontent.com/23088305/46843227-c0075400-cd9f-11e8-8eb1-f81b39f9a2f1.png)
