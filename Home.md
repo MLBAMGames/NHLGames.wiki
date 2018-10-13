@@ -49,7 +49,7 @@
 
   * [Can't get game list](cant-get-game-list)
   * [Games without streams](games-without-streams)
-  * [Testing Hosts file fails](hosts-file)
+  * [Testing Hosts file fails](hosts-file) _v1.3 and before_
 
 ## Watching streams
 ### Media players issues
