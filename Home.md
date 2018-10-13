@@ -23,7 +23,6 @@
      * [Arguments](https://github.com/NHLGames/NHLGames/blob/master/README.md#arguments)
      * [Ad Detection](https://github.com/NHLGames/NHLGames/blob/master/README.md#ad-detection)
    * [Console](https://github.com/NHLGames/NHLGames/blob/master/README.md#console)
-* [Support](https://github.com/NHLGames/NHLGames/blob/master/README.md#support)
 * [Chromecast](https://github.com/NHLGames/NHLGames/blob/master/README.md#chromecast)
   * [VLC 3.0](https://github.com/NHLGames/NHLGames/blob/master/README.md#vlc-30)
   * [Google Chrome](https://github.com/NHLGames/NHLGames/blob/master/README.md#google-chrome)
