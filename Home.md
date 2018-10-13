@@ -43,7 +43,7 @@
 ### User Interface issues
 * [App not rendering well](app-not-rendering-well)
 * [App won't start](app-wont-start)
-* [App can't edit Hosts file](hosts-file)
+* [App can't edit Hosts file](hosts-file) _v1.3 and before_
 * [Games won't record](games-wont-record)
 * [Settings won't save](settings-wont-save)
 
