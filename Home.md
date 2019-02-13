@@ -3,7 +3,6 @@
 
 * [First use](https://github.com/NHLGames/NHLGames/blob/master/README.md#first-use)
   * [Requirements](https://github.com/NHLGames/NHLGames/blob/master/README.md#requirements)
-  * [Message about the hosts file](https://github.com/NHLGames/NHLGames/blob/master/README.md#message-about-the-hosts-file) _v.1.3 and before_
   * [Is this app safe?](https://github.com/NHLGames/NHLGames/blob/master/README.md#is-this-app-safe)
  * [User interface](https://github.com/NHLGames/NHLGames/blob/master/README.md#user-interface)
    * [Games](https://github.com/NHLGames/NHLGames/blob/master/README.md#games)
@@ -15,11 +14,11 @@
      * [Rewind and Replay](https://github.com/NHLGames/NHLGames/blob/master/README.md#rewind-and-replay)
      * [Content Delivery Network (CDN)](https://github.com/NHLGames/NHLGames/blob/master/README.md#content-delivery-network-cdn)
      * [Server's Hostname](https://github.com/NHLGames/NHLGames/blob/master/README.md#servers-hostname)
-     * [Server Hosts Entry](https://github.com/NHLGames/NHLGames/blob/master/README.md#server-hosts-entry) _v.1.3 and before_
+     * [Proxy Port](https://github.com/NHLGames/NHLGames/blob/master/README.md#proxy-port)
      * [Players](https://github.com/NHLGames/NHLGames/blob/master/README.md#players)
      * [Streamer](https://github.com/NHLGames/NHLGames/blob/master/README.md#streamer)
-     * [Dark theme](https://github.com/NHLGames/NHLGames/blob/master/README.md#dark-theme)
      * [Language](https://github.com/NHLGames/NHLGames/blob/master/README.md#language)
+     * [Dark theme](https://github.com/NHLGames/NHLGames/blob/master/README.md#dark-theme)
      * [Arguments](https://github.com/NHLGames/NHLGames/blob/master/README.md#arguments)
      * [Ad Detection](https://github.com/NHLGames/NHLGames/blob/master/README.md#ad-detection)
    * [Console](https://github.com/NHLGames/NHLGames/blob/master/README.md#console)
