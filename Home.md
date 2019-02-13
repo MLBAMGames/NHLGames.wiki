@@ -49,13 +49,13 @@
   * [Testing Hosts file fails](hosts-file) _v1.3 and before_
 
 ## Watching streams
+  * [Games won't start](games-wont-start)
+  * [Streaming wrong game](streaming-wrong-game)
   * [No playback](no-playback)
   * [Games are lagging](games-are-lagging)
   * [Games are ending too soon](games-are-ending-too-soon)
   * [MPC-HC issues](mpchc-issues)
   * [MPV issues](mpv-issues)
-  * [Games won't start](games-wont-start)
-  * [Streaming wrong game](streaming-wrong-game)
 
 # Requirements
 **A Media Player (free and open source)**     
