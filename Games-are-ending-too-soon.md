@@ -13,3 +13,6 @@
 
 ### /// Debug your issue
 > You can report and open an issue on Github, but also download [livestreamer](https://github.com/NHLGames/NHLGames/releases/download/v1.2.0.1/livestreamer.zip) and use it as the default streamer to debug a stream by using the streamer argument `--loglevel=debug` and log detail about the issue that you might encounter and paste it to the issue report using the console button `Copy to clipboard`
+
+### /// If nothing works ---> NHLGames 1.3.0 is still available
+> You might have an issue with the current version of NHLGames that uses a custom proxy. NHLGames v1.3.0 is still available and does not use this method, it edits your Windows hosts file to redirect web requests. It may solve your issue.
