@@ -16,6 +16,7 @@
   * [Games won't start](games-wont-start)
   * [Streaming wrong game](streaming-wrong-game)
   * [No playback](no-playback)
+  * [Games are ending too soon](games-are-ending-too-soon)
   * [Games are lagging](games-are-lagging)
   * [MPC-HC issues](mpchc-issues)
   * [MPV issues](mpv-issues)
