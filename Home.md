@@ -44,20 +44,16 @@
 * [Settings won't save](settings-wont-save)
 
 ## Getting streams
-### Server & Hosts file issues
   * [Can't get game list](cant-get-game-list)
   * [Games without streams](games-without-streams)
   * [Testing Hosts file fails](hosts-file) _v1.3 and before_
 
 ## Watching streams
-### Media players issues
   * [No playback](no-playback)
   * [Games are lagging](games-are-lagging)
   * [Games are ending too soon](games-are-ending-too-soon)
   * [MPC-HC issues](mpchc-issues)
   * [MPV issues](mpv-issues)
-
-### Streamer issues
   * [Games won't start](games-wont-start)
   * [Streaming wrong game](streaming-wrong-game)
 
