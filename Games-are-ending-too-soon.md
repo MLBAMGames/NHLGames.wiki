@@ -7,5 +7,3 @@
 
 ### /// Network might be slow on live games
 > The NHL Network might just be saturated, try streaming a past game from yesterday. If it plays fine, then the issue is indeed the network. So, nothing can be done.
-
-> Any other issue, report and open an issue on Github
