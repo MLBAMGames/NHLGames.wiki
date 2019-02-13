@@ -17,7 +17,7 @@
 > Go to NHLGames Settings and Enable **Streamer args**, then add this line inside the text box.    
 > `--hls-segment-threads X`     
 >    
-> Value `X` goes from 1 to 10. A value of 2 or 4 should be enough.
+> Value `X` goes from 1 to 10. A value of 2 or 4 should be enough. Depends on your CPU cores (double core: 2, quad: 4)
 
 ### /// Are you using a laptop on power saver mode ? --> use Performance mode
 > Streaming games needs processor time and network bandwidth, so your laptop has to be set to *High Performance* mode. You should have a quick access to this setting next to the clock in the task bar, click on Power Options (battery logo) and drag the track bar to Best Performance.
