@@ -8,5 +8,8 @@
 ### /// Network might be slow on live games
 > The NHL Network might just be saturated, try streaming a past game from yesterday. If it plays fine, then the issue is indeed the network. So, nothing can be done.
 
+### /// MPV may work better than VLC
+> It has been reported that VLC has some difficulty when it comes to work with a proxy since v3, but MPV works fine. You may want to consider to switch to give it a try, if you did not already, to see if it solves your issue.
+
 ### /// Debug your issue
 > You can report and open an issue on Github, but also download [livestreamer](https://github.com/NHLGames/NHLGames/releases/download/v1.2.0.1/livestreamer.zip) and use it as the default streamer to debug a stream by using the streamer argument `--loglevel=debug` and log detail about the issue that you might encounter and paste it to the issue report using the console button `Copy to clipboard`
