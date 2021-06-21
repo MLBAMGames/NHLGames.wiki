@@ -12,5 +12,6 @@
 > ![image](https://user-images.githubusercontent.com/23088305/46843227-c0075400-cd9f-11e8-8eb1-f81b39f9a2f1.png)
 
 ### /// Minimize, fullscreen, close icons are not displayed --> Change the DPI settings in NHLGames.exe Properties
-> Just like the solution above, you will be able to fix it by changing the app properties.
 > ![image](https://user-images.githubusercontent.com/23088305/122771764-bafb4200-d274-11eb-86c1-aa859c016ba7.png)
+>
+> Just like the solution above, you will be able to fix it by changing the app properties.
