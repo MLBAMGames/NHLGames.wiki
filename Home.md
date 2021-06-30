@@ -35,7 +35,6 @@
 
 # Support
 
-## NHLGames
 #### [Server status](https://jwallet.github.io/nhl-games-status/)
 
 ### User Interface issues
