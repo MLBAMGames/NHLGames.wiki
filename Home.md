@@ -4,7 +4,7 @@
 * [First use](https://github.com/NHLGames/NHLGames/blob/master/README.md#first-use)
   * [Requirements](https://github.com/NHLGames/NHLGames/blob/master/README.md#requirements)
   * [Is this app safe?](https://github.com/NHLGames/NHLGames/blob/master/README.md#is-this-app-safe)
- * [User interface](https://github.com/NHLGames/NHLGames/blob/master/README.md#user-interface)
+ * [Documentation](https://github.com/NHLGames/NHLGames/blob/master/README.md#documentation)
    * [Games](https://github.com/NHLGames/NHLGames/blob/master/README.md#games)
       * [Navigation bar](https://github.com/NHLGames/NHLGames/blob/master/README.md#navigation-bar)
       * [Game panel](https://github.com/NHLGames/NHLGames/blob/master/README.md#game-panel)
