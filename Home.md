@@ -32,7 +32,7 @@
 
 # How To
 * [How to avoid being spoiled by how long the archived game lasts](hide-player-spoilers)
-* [How to cast the game to another device or TV(cast-the-game)
+* [How to cast the game to another device or TV](cast-the-game)
 
 # Support
 
