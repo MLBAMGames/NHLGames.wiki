@@ -32,7 +32,7 @@
 
 # Support
 
-#### [Server status](https://jwallet.github.io/nhl-games-status/)
+### [Server status](https://jwallet.github.io/nhl-games-status/)
 
 ### User Interface issues
 * [App not rendering well](app-not-rendering-well)
