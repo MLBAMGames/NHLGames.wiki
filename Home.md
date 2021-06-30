@@ -36,6 +36,8 @@
 # Support
 
 ## NHLGames
+#### [Server status](https://jwallet.github.io/nhl-games-status/)
+
 ### User Interface issues
 * [App not rendering well](app-not-rendering-well)
 * [App won't start](app-wont-start)
