@@ -22,7 +22,6 @@
      * [Arguments](https://github.com/NHLGames/NHLGames/blob/master/README.md#arguments)
      * [Ad Detection](https://github.com/NHLGames/NHLGames/blob/master/README.md#ad-detection)
    * [Console](https://github.com/NHLGames/NHLGames/blob/master/README.md#console)
-* [Wiki and Support](https://github.com/NHLGames/NHLGames/blob/master/README.md#wiki-and-support)
 * [Contribute](https://github.com/NHLGames/NHLGames/blob/master/README.md#contribute)
 * [Donation](https://github.com/NHLGames/NHLGames/blob/master/README.md#donation)
 * [Download](https://github.com/NHLGames/NHLGames/blob/master/README.md#download)
