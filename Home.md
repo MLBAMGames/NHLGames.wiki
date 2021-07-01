@@ -66,7 +66,7 @@
 [VLC](https://www.videolan.org/vlc/index.html) : a strong and popular cross-platform multimedia player     
 [MPC](https://mpc-hc.org/downloads/) : a light-weight media player    
 
-**A Streamer**             
+**A Streamer**        
+[StreamLink](https://streamlink.github.io/install.html) : the same based command-line tool with many more plugins (recommanded)   
 [LiveStreamer](http://docs.livestreamer.io/install.html) : a command-line tool that extracts and pipes streams into a media player    
-[StreamLink](https://streamlink.github.io/install.html) : the same based command-line tool with many more plugins 
 
