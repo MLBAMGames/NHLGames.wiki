@@ -32,7 +32,7 @@
 * [How to rewind/replay a live game, I miss half of it](replay-a-live-game)
 * [How to rewind or fast-forward (skip commercial breaks)](skip-commercial-breaks)
 * [How to record a game to watch offline later](record-a-game)
-* [How to view game highlights](game-highlights)
+* [How to watch game highlights](watch-game-highlights)
 
 # Support
 
