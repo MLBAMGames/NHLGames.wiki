@@ -33,6 +33,7 @@
 * [How to rewind or fast-forward (skip commercial breaks)](skip-commercial-breaks)
 * [How to record a game to watch offline later](record-a-game)
 * [How to watch game highlights](watch-game-highlights)
+* [How to auto-start another media during the commercial breaks](auto-start-another-media-during-breaks)
 
 # Support
 
