@@ -14,4 +14,5 @@
 
 > When the ad starts/ends you will see the Spotify app flash since NHL Games is binded to it, when use the Spotify hotkeys to resume/pause/skip a track, like shown below
 
-![spotify](https://user-images.githubusercontent.com/23088305/124153997-0bd41d00-da63-11eb-80a7-184e75d6a084.gif)
+![spotify](https://user-images.githubusercontent.com/23088305/124155584-a41ed180-da64-11eb-88fb-9da4be907646.gif)
+
