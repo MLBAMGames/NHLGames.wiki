@@ -6,6 +6,6 @@ Maybe your team won the Stanley cups and you want to have their games saved on y
 - Go to the output folder, by default it saves the game file in `%USERPROFILE%/videos`
 - You may open it while it's recording
 
-> Tip: wait a 5 to 10 minutes or so to get a nice buffer, open it in VLC, then use the `Playback > Renderer` feature to send it to your TV (chromecast, firestick, and such), by the way you can do the same thing using the _Rewind_ feature on a live game without the _Output_ feature enabled.
+> Tip: wait a 5 to 10 minutes or so to get a nice buffer, open it in VLC, then use the `Playback > Renderer` feature [to send it to your TV (chromecast, firestick, and such)](../cast-the-game), by the way you can do the same thing using the _Rewind_ feature on a live game without the _Output_ feature enabled.
 
 ![record](https://user-images.githubusercontent.com/23088305/124135498-da068a80-da51-11eb-9981-afda3dc0e1a8.gif)
