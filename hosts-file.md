@@ -1,13 +1,13 @@
-## // _Hosts file issues_
+## _Hosts file issues_
 NHLGames does not have access to the Hosts file? You will have to add the entry line manually.    
 
     Disable your anti-virus or other software like malwarebytes while doing these steps
     Hosts file location: `C:\Windows\system32\drivers\etc\`   
 
-### /// No write access --> Get administrator rights
+### No write access → Get administrator rights
 > Start the app with administrator rights. Right click on NHLGames.exe and select *Run as an administrator*
 
-### /// Hosts file is protected and cannot be modified
+### Hosts file is protected and cannot be modified
 > You will have to give administrator access to NHLGames, there are two ways:
 > - Right-click on NHLGames.exe and select *Run as an administrator* (answer yes if it asks to restart with admin privileges)  
 > - Change the permissions (details below)
@@ -16,7 +16,7 @@ NHLGames does not have access to the Hosts file? You will have to add the entry 
 ![image](https://user-images.githubusercontent.com/23088305/32588351-2443f496-c4dc-11e7-97f4-b86e5ea66789.png)   
 
 
-### /// App can't edit the Hosts file, another process is using it or access is denied
+### App can't edit the Hosts file, another process is using it or access is denied
 
 #### Editing the Hosts file with NHLGames:
 > Open NHLGames and go in Settings tab and select the "Hosts file" drop down list. There are some hosts file actions in this list that you can activate by clicking *GO*:
