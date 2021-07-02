@@ -8,7 +8,7 @@
 * [Settings won't save](settings-wont-save)
 
 ### // *Getting games*
-  * [Can't get game list](cant-get-game-list)
+  * [Can't get game list](can't-get-game-list)
   * [Games without streams](games-without-streams)
   * [Testing Hosts file fails](hosts-file)
 
