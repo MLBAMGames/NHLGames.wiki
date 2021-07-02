@@ -2,10 +2,10 @@
 
 ### // *User Interface*
 * [App not rendering well](app-not-rendering-well)
-* [App won't start](app-wont-start)
+* [App won't start](app-won't-start)
 * [App can't edit Hosts file](hosts-file)
-* [Games won't record](games-wont-record)
-* [Settings won't save](settings-wont-save)
+* [Games won't record](games-won't-record)
+* [Settings won't save](settings-won't-save)
 
 ### // *Getting games*
   * [Can't get game list](can't-get-game-list)
