@@ -58,7 +58,7 @@
   * [No playback](no-playback)
   * [Games are lagging](games-are-lagging)
   * [Games are ending too soon](games-are-ending-too-soon)
-  * [MPC-HC issues](mpchc-issues)
+  * [MPC-HC issues](mpc-hc-issues)
   * [MPV issues](mpv-issues)
 
 # Requirements
