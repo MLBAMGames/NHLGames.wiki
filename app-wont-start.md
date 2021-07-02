@@ -13,5 +13,5 @@
 ### Windows protected your PC → Run anyway
 > If you get an error on Windows 10 that says ***Windows Smartscreen protected your PC*** when trying to open NHLGames. That means Windows 10 is worried about NHLGames not being an official publisher on Windows Store. Click on *More Infos* and click on *Run anyway*.
 
-### /// Blue message boxes about Hosts file --> See Hosts file section
+### Blue message boxes about Hosts file → See Hosts file section
 > If you keep getting blue message boxes about trying to add an entry to your Hosts file and it fails, read more about Hosts file issues in this [section](hosts-file)
