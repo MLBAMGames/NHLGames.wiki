@@ -13,7 +13,7 @@
   * [Testing Hosts file fails](hosts-file)
 
 ### // *Watching streams*
-  * [Games won't start](games-wont-start)
+  * [Games won't start](games-won't-start)
   * [Streaming wrong game](streaming-wrong-game)
   * [No playback](no-playback)
   * [Games are ending too soon](games-are-ending-too-soon)
