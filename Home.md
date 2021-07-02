@@ -43,14 +43,14 @@
 ### User Interface issues
 * [App not rendering well](app-not-rendering-well)
 * [App won't start](app-wont-start)
-* [App can't edit Hosts file](hosts-file) _v1.3 and before_
+* [App can't edit Hosts file](hosts-file)
 * [Games won't record](games-wont-record)
 * [Settings won't save](settings-wont-save)
 
 ## Getting streams
   * [Can't get game list](cant-get-game-list)
   * [Games without streams](games-without-streams)
-  * [Testing Hosts file fails](hosts-file) _v1.3 and before_
+  * [Testing Hosts file fails](hosts-file)
 
 ## Watching streams
   * [Games won't start](games-wont-start)
