@@ -15,6 +15,7 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
 - To get your internal ip (local/LAN) : 
    - Click on the Network icon in the taskbar
    - Select the network you are connected on
+   - It opens the network page, click on the network name again, the first button under `Ethernet` title.
    - Scroll down to Properties: IPv4 address
 
 ![image](https://user-images.githubusercontent.com/23088305/124363564-f2210a00-dc09-11eb-9ba1-8ef03be952c6.png)
