@@ -1,6 +1,4 @@
-## *NHLGames Issues*
-
-### *How to*
+## *How to*
 * [How to avoid being spoiled by how long the archived game lasts](hide-player-spoilers)
 * [How to cast the game to another device or TV](cast-the-game)
 * [How to rewind/replay a live game, I miss half of it](replay-a-live-game)
@@ -8,6 +6,8 @@
 * [How to record a game to watch offline later](record-a-game)
 * [How to watch game highlights](watch-game-highlights)
 * [How to auto-start another media during the commercial breaks](auto-start-another-media-during-breaks)
+
+## *NHLGames Issues*
 
 ### *User Interface*
 * [App not rendering well](app-not-rendering-well)
