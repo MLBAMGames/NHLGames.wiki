@@ -17,7 +17,7 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
    - Select the network you are connected on
    - Scroll down to Properties: IPv4 address
 
-![image](https://user-images.githubusercontent.com/23088305/124361852-5a1e2300-dbff-11eb-8a8c-cb073063ff0c.png)
+![image](https://user-images.githubusercontent.com/23088305/124363564-f2210a00-dc09-11eb-9ba1-8ef03be952c6.png)
 
 
 # _Using Chromecast..._
