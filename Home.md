@@ -38,9 +38,9 @@
 # Support
 
 ### [Server status](https://jwallet.github.io/nhl-games-status/)
-### [Subreddit](https://www.reddit.com/r/nhl_games)
+### Subreddit [/r/nhl_games](https://www.reddit.com/r/nhl_games)
 
-### User Interface issues
+## User Interface issues
 * [App not rendering well](app-not-rendering-well)
 * [App won't start](app-won't-start)
 * [App can't edit Hosts file](hosts-file)
