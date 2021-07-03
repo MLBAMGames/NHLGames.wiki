@@ -1,6 +1,6 @@
 NHLGames doesn't support casting, but here are some ways to do it. Follow these steps if you want to play the game on your TV.
 
-## _Using your phone to cast_
+## _Using VLC and your phone to cast
 
 <img align="right" src="https://user-images.githubusercontent.com/23088305/124363407-0a445980-dc09-11eb-86f9-cf09796dc1aa.gif" />
 
