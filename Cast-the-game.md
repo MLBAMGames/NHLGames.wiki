@@ -1,10 +1,25 @@
-# _Using your phone_
+# _Using your phone to cast_
 
-You can redirect the stream over the Internet by using VLC player output and host it.  
-Open NHLGames, go to settings, select VLC as your default and turn on player args.  
-Type `--sout=#http{mux=ts,dst=:8080/stream}`.  
-Click on a stream, VLC should open after accepting new configs to your firewall.  
-Go on your phone and use a player such as _MPV Mobile App_ to open the link `ip:8080/stream` replace `ip` by your external ip (internet/WAN) (google `my ip`) or by your internal ip (local/LAN) (cmd.exe `ipconfig`)
+<img align="right" src="https://user-images.githubusercontent.com/23088305/124363407-0a445980-dc09-11eb-86f9-cf09796dc1aa.gif" />
+
+You can redirect the stream over the Internet by using VLC player output and host it.   
+Open NHLGames, go to Settings, 
+- Select _VLC_ as your default player
+- Enable Player args and type `--sout=#http{mux=ts,dst=:8080/stream}`  
+- Click on a stream, VLC should open after accepting new configs to your firewall.  
+- Visit [localhost:8080/stream](http://localhost:8080/stream), it should open a stream popup if you set it right, if it does you can move to the next steps.
+
+> You may need to open the port on your firewall and your router
+
+Go on your phone and download/use a player such as _VLC_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal or external IP.
+
+- To find your external ip (internet/WAN) [google `my ip`](http://google.com/search?q=my+ip)   
+- To get your internal ip (local/LAN) : 
+   - Click on the Network icon in the taskbar
+   - Select the network you are connected on
+   - Scroll down to Properties: IPv4 address
+
+![image](https://user-images.githubusercontent.com/23088305/124361852-5a1e2300-dbff-11eb-8a8c-cb073063ff0c.png)
 
 
 # _Using Chromecast..._
