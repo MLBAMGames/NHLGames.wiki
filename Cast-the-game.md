@@ -9,7 +9,7 @@ Open NHLGames, go to Settings,
 - Click on a stream, VLC should open after accepting new configs to your firewall.  
 - Visit [localhost:8080/stream](http://localhost:8080/stream), it should open a stream popup if you set it right, if it does you can move to the next steps. Otherwise, you may need to open the port on your firewall and your router
 
-Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal or external IP.
+Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal (recommanded) or external IP.
 
 - To find your external ip (internet/WAN) [google `my ip`](http://google.com/search?q=my+ip)   
 - To get your internal ip (local/LAN) : 
