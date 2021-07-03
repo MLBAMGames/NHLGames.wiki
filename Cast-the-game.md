@@ -1,4 +1,4 @@
-# _Using your phone to cast_
+## _Using your phone to cast_
 
 <img align="right" src="https://user-images.githubusercontent.com/23088305/124363407-0a445980-dc09-11eb-86f9-cf09796dc1aa.gif" />
 
@@ -22,15 +22,14 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
 ![image](https://user-images.githubusercontent.com/23088305/124363564-f2210a00-dc09-11eb-9ba1-8ef03be952c6.png)
 
 
-# _Using Chromecast..._
+## _Using VLC to cast_
 
 NHLGames doesn't support Chromecast, but VLC 3.0 player and Google Chrome does. Follow these steps if you want to play the game on your TV.
 
-### _with VLC 3.0_
 
 ![image](https://user-images.githubusercontent.com/23088305/37436787-15ef5fe2-27c0-11e8-8a47-b0a25b40a598.png)
 
-### _with Google Chrome_
+## _Using Google Chrome to cast_
 
 ![image](https://cloud.githubusercontent.com/assets/23088305/25557771/3570cf2a-2ce6-11e7-980a-b605b93c66dc.png)
 
