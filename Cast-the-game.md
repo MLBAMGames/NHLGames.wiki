@@ -17,6 +17,7 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
    - Select the network you are connected on
    - It opens the network page, click on the network name again, the first button under `Ethernet` title.
    - Scroll down to Properties: IPv4 address
+   - Use the IPv4 address to connect with your phone to the stream, like shown on the right
 
 ![image](https://user-images.githubusercontent.com/23088305/124363564-f2210a00-dc09-11eb-9ba1-8ef03be952c6.png)
 
