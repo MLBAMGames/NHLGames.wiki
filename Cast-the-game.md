@@ -15,13 +15,8 @@ Open NHLGames, go to Settings,
 - Click on a stream, VLC should open after accepting new configs to your firewall.  
 - Visit [localhost:8080/stream](http://localhost:8080/stream), it should open a stream popup if you set it right, if it does you can move to the next steps. Otherwise, you may need to open the port on your firewall and your router
 
-Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal (easier but only works at home) or external IP. Use this [online doc to find your public or local IP](https://www.avast.com/c-how-to-find-ip-address) or follow the checklist below:
+Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal (easier and only works at home) or external IP (public access for anyone). Use this [online doc to find your public or local IP](https://www.avast.com/c-how-to-find-ip-address) or follow the checklist below:
 
-- To find your external IP (internet/public/WAN):
-   - [google `my ip`](http://google.com/search?q=my+ip)
-   - Open your port `8080` on your PC  firewall to let your router connect other devices from internet or local to your PC
-   - Forward the same port on your router from Internet to your PC IP:PORT, google `YOUR_ROUTER_MODEL port forwarding` 
-   - _Warning: By using your external IP, you let anyone connect to your home network so be careful._
 - To get your internal IP (local/home/LAN): 
    - Click on the Network icon in the taskbar
    - Select the network you are connected on
@@ -29,6 +24,11 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
    - Scroll down to Properties: IPv4 address
    - Use the IPv4 address to connect with your phone to the stream, like shown here, on the right
    - You may need to open your port `8080` on your PC firewall to let other local devices connect to your PC.
+- To find your external IP (internet/public/WAN):
+   - [google `my ip`](http://google.com/search?q=my+ip)
+   - Open your port `8080` on your PC  firewall to let your router connect other devices from internet or local to your PC
+   - Forward the same port on your router from Internet to your PC IP:PORT, google `YOUR_ROUTER_MODEL port forwarding` 
+   - _Warning: By using your external IP, you let anyone connect to your home network so be careful._
 
 ![image](https://user-images.githubusercontent.com/23088305/124363564-f2210a00-dc09-11eb-9ba1-8ef03be952c6.png)
 ![network](https://user-images.githubusercontent.com/23088305/124395323-7b4f4400-dcd1-11eb-894d-237e63f8aef4.gif)
