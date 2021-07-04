@@ -19,7 +19,8 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
 
 - To find your external IP (internet/public/WAN):
    - [google `my ip`](http://google.com/search?q=my+ip)
-   - Open your port 8080 on your PC  firewall, then on your router for your PC IP. 
+   - Open your port `8080` on your PC  firewall to let your router connect other devices from internet or local to your PC
+   - Forward the same port on your router from Internet to your PC IP:PORT, google `YOUR_ROUTER_MODEL port forwarding` 
    - _Warning: By using your external IP, you let anyone connect to your home network so be careful._
 - To get your internal IP (local/home/LAN): 
    - Click on the Network icon in the taskbar
@@ -27,6 +28,7 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
    - It opens the network page, click on the network name again, the first button under `Ethernet` title.
    - Scroll down to Properties: IPv4 address
    - Use the IPv4 address to connect with your phone to the stream, like shown here, on the right
+   - You may need to open your port `8080` on your PC firewall to let other local devices connect to your PC.
 
 ![image](https://user-images.githubusercontent.com/23088305/124363564-f2210a00-dc09-11eb-9ba1-8ef03be952c6.png)
 ![network](https://user-images.githubusercontent.com/23088305/124395323-7b4f4400-dcd1-11eb-894d-237e63f8aef4.gif)
