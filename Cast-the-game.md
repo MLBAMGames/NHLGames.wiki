@@ -1,5 +1,7 @@
 NHLGames doesn't support casting, but here are some ways to do it. Follow these steps if you want to play the game on your TV.
 
+> If you stream a live game and it lags, use the [Rewind feature](https://github.com/NHLGames/NHLGames#rewind-and-replay) to set your stream _X_ minutes behind Live and get a nice buffer.
+
 ## _Using VLC and your phone to cast_
 
 <img align="right" src="https://user-images.githubusercontent.com/23088305/124363407-0a445980-dc09-11eb-86f9-cf09796dc1aa.gif" />
