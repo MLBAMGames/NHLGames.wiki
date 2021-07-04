@@ -4,7 +4,8 @@ NHLGames doesn't support casting, but here are some ways to do it. Follow these 
 
 <img align="right" src="https://user-images.githubusercontent.com/23088305/124363407-0a445980-dc09-11eb-86f9-cf09796dc1aa.gif" />
 
-You can redirect the stream over the Internet by using VLC player output and host it.   
+You can host the stream from your PC by using VLC player output to any other devices on your local network, having a pool party maybe? If you open external port on your router you may also stream it over the Internet, having to wait 2hrs at the hospital?
+    
 Open NHLGames, go to Settings, 
 - Select _VLC_ as your default player
 - Enable Player args and type `--sout=#http{mux=ts,dst=:8080/stream}`  
