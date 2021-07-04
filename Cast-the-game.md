@@ -26,7 +26,7 @@ Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the li
    - Use the IPv4 address to connect with your phone to the stream, like shown here, on the right
 
 ![image](https://user-images.githubusercontent.com/23088305/124363564-f2210a00-dc09-11eb-9ba1-8ef03be952c6.png)
-
+![network](https://user-images.githubusercontent.com/23088305/124395323-7b4f4400-dcd1-11eb-894d-237e63f8aef4.gif)
 
 ## _Using VLC to cast_
 
