@@ -15,7 +15,7 @@ Open NHLGames, go to Settings,
 - Click on a stream, VLC should open after accepting new configs to your firewall.  
 - Visit [localhost:8080/stream](http://localhost:8080/stream), it should open a stream popup if you set it right, if it does you can move to the next steps. Otherwise, you may need to open the port on your firewall and your router
 
-Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your [internal (easier but only works at home) or external IP](https://www.avast.com/c-how-to-find-ip-address).
+Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal (easier but only works at home) or external IP. Use this [online doc to find your public or local IP](https://www.avast.com/c-how-to-find-ip-address) or follow the checklist below :
 
 - To find your external IP (internet/WAN) [google `my ip`](http://google.com/search?q=my+ip), and open your port 8080 on your PC  firewall, then on your router for your PC IP. By using your external IP, you let anyone connect to your home network so be careful.
 - To get your internal IP (local/LAN): 
