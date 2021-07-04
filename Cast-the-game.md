@@ -17,8 +17,11 @@ Open NHLGames, go to Settings,
 
 Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal (easier but only works at home) or external IP. Use this [online doc to find your public or local IP](https://www.avast.com/c-how-to-find-ip-address) or follow the checklist below:
 
-- To find your external IP (internet/WAN) [google `my ip`](http://google.com/search?q=my+ip), and open your port 8080 on your PC  firewall, then on your router for your PC IP. By using your external IP, you let anyone connect to your home network so be careful.
-- To get your internal IP (local/LAN): 
+- To find your external IP (internet/public/WAN):
+   - [google `my ip`](http://google.com/search?q=my+ip)
+   - Open your port 8080 on your PC  firewall, then on your router for your PC IP. 
+   - _Warning: By using your external IP, you let anyone connect to your home network so be careful._
+- To get your internal IP (local/home/LAN): 
    - Click on the Network icon in the taskbar
    - Select the network you are connected on
    - It opens the network page, click on the network name again, the first button under `Ethernet` title.
