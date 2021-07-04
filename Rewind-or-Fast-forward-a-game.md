@@ -3,7 +3,7 @@
 - Set MPV player (this player has a stream buffer) as your default player
 - Set in settings _Rewind Live_ to a nice buffer of 60 minutes, 
 - On the game panel, use the Rewind action and start a stream
-- Fast-forward in MPV using Right-Arrow on your keyboard, rewind with Left-Arrow. Pause with Right-Click.
+- Fast-forward in MPV using Right or Up arrows on your keyboard, rewind with Left or Up arrows. Pause with Right-Click.
 
 You will be able to rewind live action, fast-forward so you can skip the period break completely.   
 
@@ -12,6 +12,6 @@ You will be able to rewind live action, fast-forward so you can skip the period 
 ### Game is over
 You just need MPV Player
 - Start a stream
-- Click any segment of the stream or use the hotkeys Left-Arrow/Right-Arrow.
+- Click any segment of the stream or use the hotkeys Left/Right arrows to skip -5/+5 secs, or Up/Down arrows to skip -60/+60 secs.
 
 ![skip](https://user-images.githubusercontent.com/23088305/124060575-5621b380-d9fb-11eb-845e-f7adad7768b3.gif)
