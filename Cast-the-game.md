@@ -17,7 +17,7 @@ Open NHLGames, go to Settings,
 
 Go on your phone and download/use a player such as _VLC_ or _MPV_ to open the link `YOUR_IP:8080/stream` replace `YOUR_IP` by your internal (easier but only works at home) or external IP.
 
-- To find your external IP (internet/WAN) [google `my ip`](http://google.com/search?q=my+ip), and open your port 8080 on your PC  firewall, then on your router for your PC IP.
+- To find your external IP (internet/WAN) [google `my ip`](http://google.com/search?q=my+ip), and open your port 8080 on your PC  firewall, then on your router for your PC IP. By using your external IP, you let anyone connect to your home network so be careful.
 - To get your internal IP (local/LAN): 
    - Click on the Network icon in the taskbar
    - Select the network you are connected on
