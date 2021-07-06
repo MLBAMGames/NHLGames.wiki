@@ -6,7 +6,8 @@
 ![replay](https://user-images.githubusercontent.com/23088305/124059196-aa776400-d9f8-11eb-9519-cee610bcbcaf.gif)
 
 ### Replay it
-- Go to settings set the _Live Replay_ to your preference, by default it's when the puck drops
+- Go to settings set the _Live Replay_ to your preference
+   - By default it's when the puck drops (~10 minutes after game time)
 - On the game panel, select the Replay action
 - Start a stream
 
