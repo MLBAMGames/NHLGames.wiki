@@ -1,5 +1,5 @@
 ### Rewind it
-- Go to settings set the _Live Rewind_ to the game time or so
+- Go to settings set the _Live Rewind_ to the game time that you want it to start from
 - On the game panel, select the Rewind action
 - Start a stream
 
